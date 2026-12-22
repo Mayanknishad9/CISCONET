@@ -26,4 +26,4 @@ The report describes a Python tool with `Conf/`, `src/` and `tests/` folders. Th
 
 ## Author
 
-Mayank Nishad ([@Mayanknishad9](https://github.com/Mayanknishad9))
+Mayank Nishad ([@Mayanknishad9](https://github.com/Mayanknishad9)) | Software Engineering Expert @ xAI (SpacexAI)
